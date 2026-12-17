@@ -1,10 +1,10 @@
 {
   "source": {
     "repository": "ianlucas/cs2-lib",
-    "commit": "f5389d98a8f01432bfa11168236e050f92c38529",
+    "commit": "de6b10d296c34fb2a6492d02a2f4d97dbcdca46c",
     "package": "@ianlucas/cs2-lib",
-    "version": "9.11.0",
-    "integrity": "sha512-UzHJxO4lAHkTVhJF5YlA6YTi+gt2pBIUSw13barrcED3JEhQdxeZryXFATGLJIsO4RANQclEN1dVsKTyS6Qk5g=="
+    "version": "9.12.0",
+    "integrity": "sha512-fbtVAYcsfswKLjy/OT/pSNbv4B9wlldPVkN3ttetoDsv3w+ArRHMf6bUU3K04XXMKAJIgbei5QV6zid1M+aBaw=="
   },
   "weapons": [
     {
@@ -74233,6 +74233,106 @@
     },
     {
       "defIndex": 12618,
+      "finish": "gold",
+      "category": 47
+    },
+    {
+      "defIndex": 12711,
+      "finish": "paper",
+      "category": 47
+    },
+    {
+      "defIndex": 12712,
+      "finish": "foil",
+      "category": 47
+    },
+    {
+      "defIndex": 12713,
+      "finish": "holo",
+      "category": 47
+    },
+    {
+      "defIndex": 12714,
+      "finish": "gold",
+      "category": 47
+    },
+    {
+      "defIndex": 12715,
+      "finish": "paper",
+      "category": 47
+    },
+    {
+      "defIndex": 12716,
+      "finish": "foil",
+      "category": 47
+    },
+    {
+      "defIndex": 12717,
+      "finish": "holo",
+      "category": 47
+    },
+    {
+      "defIndex": 12718,
+      "finish": "gold",
+      "category": 47
+    },
+    {
+      "defIndex": 12719,
+      "finish": "paper",
+      "category": 47
+    },
+    {
+      "defIndex": 12720,
+      "finish": "foil",
+      "category": 47
+    },
+    {
+      "defIndex": 12721,
+      "finish": "holo",
+      "category": 47
+    },
+    {
+      "defIndex": 12722,
+      "finish": "gold",
+      "category": 47
+    },
+    {
+      "defIndex": 12723,
+      "finish": "paper",
+      "category": 47
+    },
+    {
+      "defIndex": 12724,
+      "finish": "foil",
+      "category": 47
+    },
+    {
+      "defIndex": 12725,
+      "finish": "holo",
+      "category": 47
+    },
+    {
+      "defIndex": 12726,
+      "finish": "gold",
+      "category": 47
+    },
+    {
+      "defIndex": 12727,
+      "finish": "paper",
+      "category": 47
+    },
+    {
+      "defIndex": 12728,
+      "finish": "foil",
+      "category": 47
+    },
+    {
+      "defIndex": 12729,
+      "finish": "holo",
+      "category": 47
+    },
+    {
+      "defIndex": 12730,
       "finish": "gold",
       "category": 47
     }
