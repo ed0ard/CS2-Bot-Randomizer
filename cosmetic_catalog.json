@@ -1,10 +1,10 @@
 {
   "source": {
     "repository": "ianlucas/cs2-lib",
-    "commit": "de6b10d296c34fb2a6492d02a2f4d97dbcdca46c",
+    "commit": "53d8a5ed22712226effdb56ffadbbbd8144c66d3",
     "package": "@ianlucas/cs2-lib",
-    "version": "9.12.0",
-    "integrity": "sha512-fbtVAYcsfswKLjy/OT/pSNbv4B9wlldPVkN3ttetoDsv3w+ArRHMf6bUU3K04XXMKAJIgbei5QV6zid1M+aBaw=="
+    "version": "9.13.0",
+    "integrity": "sha512-LT5ulbkB2TGU0TPmnPKnKb1oSgCxA5GxWfQW2Zue/54L84FaAEUm1GiIhWzl13JD8FhhuPrwmOU6XAotOE0Gdw=="
   },
   "weapons": [
     {
